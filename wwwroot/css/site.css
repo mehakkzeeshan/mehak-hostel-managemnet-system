@@ -1,0 +1,144 @@
+:root {
+    --primary-blue: #3B82F6;
+    --teal-accent: #14B8A6;
+    --dark-text: #1E293B;
+    --light-bg: #F8FAFC;
+    --white: #FFFFFF;
+    --sidebar-width: 260px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+    overflow-x: hidden;
+}
+
+/* Sidebar Styling */
+#sidebar {
+    width: var(--sidebar-width);
+    height: 100vh;
+    position: fixed;
+    background: var(--dark-text);
+    color: white;
+    transition: all 0.3s;
+    z-index: 1000;
+}
+
+    #sidebar .nav-link {
+        color: #94A3B8;
+        padding: 12px 25px;
+        border-radius: 0;
+        transition: 0.3s;
+    }
+
+        #sidebar .nav-link:hover, #sidebar .nav-link.active {
+            background: #334155;
+            color: var(--primary-blue);
+            border-left: 4px solid var(--primary-blue);
+        }
+
+/* Main Content Area */
+#content {
+    margin-left: var(--sidebar-width);
+    padding: 20px;
+    width: calc(100% - var(--sidebar-width));
+}
+
+/* Cards & UI Elements */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.bg-pending {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.bg-success-custom {
+    background: #D1FAE5;
+    color: #065F46;
+}
+
+/* Login Page specific */
+.login-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #3B82F6 0%, #1E293B 100%);
+}
+/* Sticky Note Styles */
+.sticky-note {
+    padding: 25px;
+    height: 250px;
+    border-radius: 2px;
+    position: relative;
+    transition: transform 0.2s ease-in-out;
+}
+
+    .sticky-note:hover {
+        transform: scale(1.03) rotate(1deg);
+        z-index: 5;
+    }
+
+/* Colors for Notes */
+.note-yellow {
+    background-color: #FEF3C7;
+    border-bottom: 4px solid #F59E0B;
+}
+
+.note-teal {
+    background-color: #CCFBF1;
+    border-bottom: 4px solid #14B8A6;
+}
+
+.note-pink {
+    background-color: #FCE7F3;
+    border-bottom: 4px solid #EC4899;
+}
+
+.note-content h5 {
+    color: #1E293B;
+    margin-bottom: 15px;
+    border-bottom: 1px dashed rgba(0,0,0,0.1);
+    padding-bottom: 5px;
+}
+
+.note-content p {
+    color: #475569;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.note-footer {
+    position: absolute;
+    bottom: 20px;
+    left: 25px;
+    right: 25px;
+    color: #64748B;
+    font-size: 0.8rem;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    padding-top: 10px;
+}

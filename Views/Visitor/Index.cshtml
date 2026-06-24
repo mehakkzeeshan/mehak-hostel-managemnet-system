@@ -1,0 +1,120 @@
+﻿@{
+    ViewData["Title"] = "Visitor Records";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h3 class="fw-bold">Visitor Management</h3>
+        <p class="text-muted">Track and log guests entering the hostel premises</p>
+    </div>
+    <!-- Button to trigger Modal for New Entry -->
+    <button class="btn btn-primary shadow-sm" data-bs-toggle="modal" data-bs-target="#visitorModal">
+        <i class="fa-solid fa-person-walking-arrow-right me-2"></i>New Visitor Entry
+    </button>
+</div>
+
+<!-- Stats for Visitors -->
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm p-3 bg-white">
+            <small class="text-muted d-block">Visitors Today</small>
+            <h4 class="fw-bold">14</h4>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm p-3 bg-white">
+            <small class="text-muted d-block">Currently Inside</small>
+            <h4 class="fw-bold text-success">3</h4>
+        </div>
+    </div>
+</div>
+
+<!-- Visitor Records Table -->
+<div class="card border-0 shadow-sm">
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="bg-light">
+                    <tr>
+                        <th class="ps-4">Visitor Name</th>
+                        <th>Contact</th>
+                        <th>Visiting Student</th>
+                        <th>Purpose</th>
+                        <th>Check-In</th>
+                        <th>Check-Out</th>
+                        <th class="text-end pe-4">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="ps-4">
+                            <div class="fw-bold">Humna Rashid</div>
+                        </td>
+                        <td>+923170483738</td>
+                        <td>Mehak Zeeshan (Room 102)</td>
+                        <td><span class="badge bg-light text-dark border">Family</span></td>
+                        <td>10:30 AM</td>
+                        <td>11:45 AM</td>
+                        <td class="text-end pe-4">
+                            <span class="badge bg-secondary">Exited</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="ps-4">
+                            <div class="fw-bold">Aish Murtaza</div>
+                        </td>
+                        <td>+92 345677887</td>
+                        <td>Anoushah Sohail (Room 305)</td>
+                        <td><span class="badge bg-light text-dark border">Delivery</span></td>
+                        <td>02:15 PM</td>
+                        <td>--</td>
+                        <td class="text-end pe-4">
+                            <span class="badge bg-success">In Campus</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Modal for New Visitor Entry (UI Only) -->
+<div class="modal fade" id="visitorModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold">Visitor Entry Form</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Visitor's Full Name</label>
+                        <input type="text" class="form-control" placeholder="Enter name">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Contact Number</label>
+                        <input type="text" class="form-control" placeholder="Phone number">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Student to Visit</label>
+                        <input type="text" class="form-control" placeholder="Name or Room No.">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Purpose of Visit</label>
+                        <select class="form-select">
+                            <option>Family</option>
+                            <option>Friend</option>
+                            <option>Delivery</option>
+                            <option>Maintenance</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Check In Visitor</button>
+            </div>
+        </div>
+    </div>
+</div>

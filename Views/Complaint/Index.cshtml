@@ -1,0 +1,72 @@
+﻿@{
+    ViewData["Title"] = "Complaints";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h3 class="fw-bold">Student Complaints</h3>
+        <p class="text-muted">Manage and resolve hostel maintenance issues</p>
+    </div>
+    <button class="btn btn-danger shadow-sm">
+        <i class="fa-solid fa-plus me-2"></i>Log New Complaint
+    </button>
+</div>
+
+<div class="card border-0 shadow-sm">
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="bg-light">
+                    <tr>
+                        <th class="ps-4">ID</th>
+                        <th>Student Name</th>
+                        <th>Category</th>
+                        <th>Issue</th>
+                        <th>Date</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                        <th class="text-end pe-4">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="ps-4">#CMP-102</td>
+                        <td><span class="fw-bold">Robert Fox</span><br><small>Room 204</small></td>
+                        <td>Plumbing</td>
+                        <td class="text-truncate" style="max-width: 200px;">Water leakage in the bathroom sink.</td>
+                        <td>Oct 24, 2023</td>
+                        <td><span class="badge bg-danger px-3">High</span></td>
+                        <td><span class="badge bg-secondary-subtle text-secondary border">Open</span></td>
+                        <td class="text-end pe-4">
+                            <button class="btn btn-sm btn-outline-primary">Resolve</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="ps-4">#CMP-105</td>
+                        <td><span class="fw-bold">Jane Cooper</span><br><small>Room 105</small></td>
+                        <td>Electrical</td>
+                        <td>Ceiling fan making loud noise.</td>
+                        <td>Oct 25, 2023</td>
+                        <td><span class="badge bg-warning text-dark px-3">Medium</span></td>
+                        <td><span class="badge bg-info-subtle text-info border">In Progress</span></td>
+                        <td class="text-end pe-4">
+                            <button class="btn btn-sm btn-outline-primary">Resolve</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="ps-4">#CMP-108</td>
+                        <td><span class="fw-bold">Cody Fisher</span><br><small>Room 312</small></td>
+                        <td>Furniture</td>
+                        <td>Study table leg is broken.</td>
+                        <td>Oct 26, 2023</td>
+                        <td><span class="badge bg-info px-3 text-white">Low</span></td>
+                        <td><span class="badge bg-success-subtle text-success border">Resolved</span></td>
+                        <td class="text-end pe-4">
+                            <button class="btn btn-sm btn-outline-secondary">Details</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

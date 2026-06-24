@@ -1,0 +1,40 @@
+﻿<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a asp-action="Index">Students</a></li>
+    <li class="breadcrumb-item active">Add New</li>
+  </ol>
+</nav>
+
+<div class="card border-0 shadow-sm p-4">
+    <h4 class="mb-4">Student Admission Form</h4>
+    <form class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="John Doe">
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="john@email.com">
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">Phone</label>
+            <input type="text" class="form-control">
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">Department</label>
+            <select class="form-select">
+                <option>Engineering</option>
+                <option>Business</option>
+                <option>Arts</option>
+            </select>
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">Assign Room</label>
+            <input type="text" class="form-control" placeholder="e.g. 104-B">
+        </div>
+        <div class="col-12 mt-4">
+            <button type="submit" class="btn btn-primary px-5">Save Student</button>
+            <a asp-action="Index" class="btn btn-light border ms-2">Cancel</a>
+        </div>
+    </form>
+</div>

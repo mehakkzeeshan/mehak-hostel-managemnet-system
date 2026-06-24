@@ -1,0 +1,40 @@
+﻿<div class="d-flex justify-content-between align-items-center mb-4">
+    <h3 class="fw-bold">Student Management</h3>
+    <a asp-controller="Student" asp-action="Add" class="btn btn-primary shadow">
+        <i class="fa-solid fa-plus me-2"></i>Add New Student
+    </a>
+</div>
+
+<div class="card border-0 shadow-sm">
+    <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+            <thead class="bg-light">
+                <tr>
+                    <th class="ps-4">Student</th>
+                    <th>ID</th>
+                    <th>Room</th>
+                    <th>Join Date</th>
+                    <th>Status</th>
+                    <th class="text-end pe-4">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="ps-4">
+                        <div class="d-flex align-items-center">
+                            <img src="https://ui-avatars.com/api/?name=Mark+Z" class="rounded-circle me-3" width="40">
+                            <div><div class="fw-bold">Mark Z.</div><div class="small text-muted">mark@example.com</div></div>
+                        </div>
+                    </td>
+                    <td>#ST-8821</td>
+                    <td>Block A - 102</td>
+                    <td>Jan 12, 2024</td>
+                    <td><span class="badge bg-success-subtle text-success px-3">Active</span></td>
+                    <td class="text-end pe-4">
+                        <button class="btn btn-sm btn-light border"><i class="fa-solid fa-pen"></i></button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

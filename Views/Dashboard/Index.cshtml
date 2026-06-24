@@ -1,0 +1,110 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container-fluid">
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <h3>Welcome back, Admin! 👋</h3>
+            <p class="text-muted">Here's what's happening in your hostel today.</p>
+        </div>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-3">
+            <div class="card p-3 border-start border-primary border-4">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <p class="text-muted mb-1">Total Students</p>
+                        <h3 class="fw-bold">450</h3>
+                    </div>
+                    <i class="fa-solid fa-user-grad text-primary fs-2"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card p-3 border-start border-success border-4">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <p class="text-muted mb-1">Available Rooms</p>
+                        <h3 class="fw-bold">24</h3>
+                    </div>
+                    <i class="fa-solid fa-door-open text-success fs-2"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card p-3 border-start border-warning border-4">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <p class="text-muted mb-1">Pending Fees</p>
+                        <h3 class="fw-bold">12</h3>
+                    </div>
+                    <i class="fa-solid fa-clock text-warning fs-2"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card p-3 border-start border-danger border-4">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <p class="text-muted mb-1">Complaints</p>
+                        <h3 class="fw-bold">5</h3>
+                    </div>
+                    <i class="fa-solid fa-exclamation-triangle text-danger fs-2"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Students Table -->
+    <div class="card shadow-sm">
+        <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+            <h5 class="mb-0 fw-bold">Recent Student Registrations</h5>
+            <a href="/Student" class="btn btn-sm btn-outline-primary">View All</a>
+        </div>
+        <div class="table-responsive p-3">
+            <table class="table table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Room No</th>
+                        <th>Hostel Block</th>
+                        <th>Joining Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <img src="https://ui-avatars.com/api/?name=John+Doe" class="rounded-circle me-2" width="30">
+                                John Doe
+                            </div>
+                        </td>
+                        <td>101-A</td>
+                        <td>Block Alpha</td>
+                        <td>15 May 2024</td>
+                        <td><span class="status-badge bg-success-custom">Active</span></td>
+                        <td><button class="btn btn-sm btn-light border">Details</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <img src="https://ui-avatars.com/api/?name=Sarah+Smith" class="rounded-circle me-2" width="30">
+                                Sarah Smith
+                            </div>
+                        </td>
+                        <td>205-B</td>
+                        <td>Block Beta</td>
+                        <td>14 May 2024</td>
+                        <td><span class="status-badge bg-pending">Pending</span></td>
+                        <td><button class="btn btn-sm btn-light border">Details</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
